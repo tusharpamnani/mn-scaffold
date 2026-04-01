@@ -1,0 +1,36 @@
+{
+  "name": "mn-scaffold",
+  "version": "1.0.2",
+  "description": "Scaffold Midnight network project templates interactively",
+  "main": "bin/index.js",
+  "type": "module",
+  "bin": {
+    "mn-scaffold": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepare": "node -e \"require('fs').chmodSync('bin/index.js', '755')\""
+  },
+  "keywords": [
+    "midnight-network",
+    "compact",
+    "scaffold",
+    "cli",
+    "blockchain"
+  ],
+  "author": "Tushar Pamnani",
+  "license": "MIT",
+  "dependencies": {
+    "degit": "^2.8.4",
+    "kleur": "^4.1.5",
+    "prompts": "^2.4.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
