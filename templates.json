@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hello-world",
+    "title": "Hello World",
+    "description": "Basic Compact usage with public state, ZK proofs, and CLI interaction.",
+    "category": "Basics",
+    "difficulty": "beginner",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-hello-world",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-hello-world"
+  },
+  {
+    "id": "counter",
+    "title": "Counter",
+    "description": "Simple counter contract using Compact with public state and ZK proofs.",
+    "category": "Basics",
+    "difficulty": "beginner",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-counter",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-counter"
+  },
+  {
+    "id": "calculator",
+    "title": "Calculator",
+    "description": "Calculator using Compact with witness functions, verification, and CLI interaction.",
+    "category": "Basics",
+    "difficulty": "beginner",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-calculator",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-calculator"
+  },
+  {
+    "id": "todo",
+    "title": "Todo",
+    "description": "Todo app using Compact with private state, ZK proofs, and CLI interaction.",
+    "category": "State & Storage",
+    "difficulty": "beginner",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-todo",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-todo"
+  },
+  {
+    "id": "bulletin-board",
+    "title": "Bulletin Board",
+    "description": "Bulletin board using Compact with public state, ZK proofs, and CLI interaction.",
+    "category": "State & Storage",
+    "difficulty": "beginner",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-bulletin-board",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-bulletin-board"
+  },
+  {
+    "id": "escrow",
+    "title": "Escrow",
+    "description": "Escrow contract using Compact with public state, ZK proofs, and CLI interaction.",
+    "category": "Governance & Finance",
+    "difficulty": "intermediate",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-escrow",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-escrow"
+  },
+  {
+    "id": "voting",
+    "title": "Voting",
+    "description": "Voting app using Compact with a commit-reveal scheme and ZK proofs.",
+    "category": "Governance & Finance",
+    "difficulty": "intermediate",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-voting",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-voting"
+  },
+  {
+    "id": "quadratic-voting",
+    "title": "Quadratic Voting",
+    "description": "Quadratic voting using Compact with private state and ZK proofs.",
+    "category": "Governance & Finance",
+    "difficulty": "intermediate",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-quadratic-voting",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-quadratic-voting"
+  },
+  {
+    "id": "token-transfers",
+    "title": "Token Transfers",
+    "description": "Token transfers supporting minting, shielded and unshielded transfers using Compact.",
+    "category": "DeFi Primitives",
+    "difficulty": "intermediate",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-token-transfers",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-token-transfers"
+  },
+  {
+    "id": "bonding-curve",
+    "title": "Bonding Curve",
+    "description": "Bonding curve contract using Compact with private state and ZK proofs.",
+    "category": "DeFi Primitives",
+    "difficulty": "intermediate",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-bonding-curve",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-bonding-curve"
+  },
+  {
+    "id": "zk-allowlist",
+    "title": "ZK Allowlist",
+    "description": "Private allowlist using Compact with ZK proofs — prove membership without revealing identity.",
+    "category": "ZK & Privacy",
+    "difficulty": "advanced",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-allowlist",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-allowlist"
+  },
+  {
+    "id": "battleship",
+    "title": "Battleship",
+    "description": "Battleship game using Compact with private state and ZK proofs for hidden board verification.",
+    "category": "ZK & Privacy",
+    "difficulty": "advanced",
+    "repo": "tusharpamnani/midnight-programs-list",
+    "subdir": "compact-battleship",
+    "branch": "main",
+    "link": "https://github.com/tusharpamnani/midnight-programs-list/tree/main/compact-battleship"
+  }
+]

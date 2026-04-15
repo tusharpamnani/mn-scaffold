@@ -11,6 +11,18 @@
 npx mn-scaffold
 ```
 
+### Direct Installs
+
+Skip interactive selection by providing a template ID and (optionally) a project name:
+
+```bash
+# Provide only template (will prompt for name)
+npx mn-scaffold --template <id>
+
+# Fully automated: template + project name
+npx mn-scaffold --template <id> [project-name]
+```
+
 The CLI walks you through three simple steps:
 
 1. **Category**: pick a domain (Basics, DeFi, ZK & Privacy, etc.)
